@@ -11,6 +11,9 @@ from drift_detector import analyze_drift
 from ai_detective import run_ai_detective
 from data_healer import heal_production_data
 from report_generator import create_audit_pdf
+from corruptor import generate_datasets
+if not os.path.exists("data/reference_data.csv"):
+    generate_datasets()
 
 load_dotenv()
 
